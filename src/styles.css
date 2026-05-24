@@ -1,1 +1,83 @@
 /* You can add global styles to this file, and also import other style files */
+
+git config user.name/* Bootstrap Icons will be loaded via CDN link in index.html */
+
+
+:root {
+  --brand: #635bff;
+  --brand-2: #1dbf73;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --text: #1d1e25;
+  --muted: #6c757d;
+  --border: #e4e6ef;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body.dark {
+  --bg: #0f1117;
+  --surface: #151923;
+  --text: #f8f9fa;
+  --muted: #b0b8c1;
+  --border: #242938;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-surface {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.image-zoom {
+  overflow: hidden;
+}
+
+.image-zoom img {
+  transition: transform 0.3s ease;
+}
+
+.image-zoom:hover img {
+  transform: scale(1.08);
+}
+
+.sticky-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  backdrop-filter: blur(12px);
+}
+
+.section-title {
+  font-weight: 700;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e9ecef 25%, #f8f9fa 37%, #e9ecef 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+body.dark .skeleton {
+  background: linear-gradient(90deg, #242938 25%, #2c3141 37%, #242938 63%);
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
